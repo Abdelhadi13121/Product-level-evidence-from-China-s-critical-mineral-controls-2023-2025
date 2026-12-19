@@ -1,0 +1,145 @@
+hs8,hs6,mineral,role,control_wave,announced,years_in_tariff,gacc_description
+25041010,250410,graphite,treated,W2_graphite,2023-10-20,all,Natural graphite in flakes
+25041091,250410,graphite,treated,W2_graphite,2023-10-20,all,Spherical graphite
+25041099,250410,graphite,treated,W2_graphite,2023-10-20,all,"Other natural graphite, in powder of in flakes"
+25111000,251110,barytes,control,,,all,Natural barium sulphate (barytes)
+25262010,252620,talc,control,,,all,"Natural steatite, crushed or powdered"
+25262020,252620,talc,control,,,all,"Talc, crushed or powdered"
+25292100,252921,fluorspar,control,,,all,Fluorspar containing by weight<=97% of calcium fluoride
+25292200,252922,fluorspar,control,,,all,Fluorspar containing by weight>97% of calcium fluoride
+26171010,261710,antimony,treated,W3_antimony,2024-08-15,all,Crude antimony (Antimony concentrates of mineral products)
+26171090,261710,antimony,treated,W3_antimony,2024-08-15,all,"Other antimony ores&concentrates, nes"
+28045000,280450,tellurium,treated,W4_feb2025,2025-02-04,all,Boron; tellurium
+28046117,280461,silicon,control,,,all,"Monocrystals doped cylinders or rods,for use in electronics,d>=30cm"
+28046119,280461,silicon,control,,,all,"Monocrystals doped cylinders or rods,for use in electronics,7.5cm<=d<30"
+28046120,280461,silicon,control,,,all,"Monocrytl doped Si cylinders/rods, d.<7.5cm, wt.>=99.99%, for electr"
+28046190,280461,silicon,control,,,all,Other silicon containing by wt.>=99.99%
+28046900,280469,silicon,control,,,all,Silicon containing by weight<99.99% of silicon
+28047010,280470,phosphorus,control,,,all,Yellow phosphorus(white phosphorus)
+28047090,280470,phosphorus,control,,,all,Other phosphorus
+28048000,280480,arsenic,control,,,all,Arsenic
+28049010,280490,selenium,control,,,all,"Sn crystals, cylinders/rods, doped for electronics"
+28049090,280490,selenium,control,,,all,"Selenium,nes"
+28053011,280530,rare_earths,treated,W5_apr2025,2025-04-04,all,"Neodymium, not intermixed or interalloyed"
+28053012,280530,rare_earths,treated,W5_apr2025,2025-04-04,all,"Dysprosium, not intermixed or interalloyed"
+28053013,280530,rare_earths,treated,W5_apr2025,2025-04-04,all,"Terbium,not intermixed or interalloyed"
+28053014,280530,rare_earths,treated,W5_apr2025,2025-04-04,all,"Lanthanum, not intermixed or interalloyed"
+28053015,280530,rare_earths,treated,W5_apr2025,2025-04-04,all,"Cerium, not intermixed or interalloyed"
+28053016,280530,rare_earths,treated,W5_apr2025,2025-04-04,all,"Praseodymium, not intermixed or interalloyed"
+28053017,280530,rare_earths,treated,W5_apr2025,2025-04-04,all,"Yttrium, not intermixed or interalloyed"
+28053018,280530,rare_earths,treated,W5_apr2025,2025-04-04,2022-2026,"Scandium, not intermixed or interalloyed"
+28053019,280530,rare_earths,treated,W5_apr2025,2025-04-04,all,"Othr rare-earth metals, scandium, not intermixed or interalloyed"
+28053021,280530,rare_earths,treated,W5_apr2025,2025-04-04,all,"Rare-earth metals, scandium&yttrium, battery grade, inter- mixed/alloy"
+28053029,280530,rare_earths,treated,W5_apr2025,2025-04-04,all,"Rare-earth metals, scandium&yttrium, inter- mixed/alloyed, nes"
+28111110,281111,fluorine_chem,control,,,all,"Hydrofluoric acid,electronic-grade"
+28111190,281111,fluorine_chem,control,,,all,Other Hydrofluoric acid
+28182000,281820,alumina,control,,,all,"Aluminium oxide, not artificial corundum"
+28201000,282010,manganese,control,,,all,Manganese dioxide
+28230000,282300,titanium,control,,,all,Titanium oxides
+28252010,282520,lithium,control,,,all,Lithium hydroxide
+28252090,282520,lithium,control,,,all,Lithium oxide
+28253010,282530,vanadium,control,,,all,Divanadium pentoxides
+28253090,282530,vanadium,control,,,all,"Vanadium oxides&hydroxides, nes"
+28256000,282560,gallium_germanium,treated,W1_GaGe,2023-07-03,all,Germanium oxides&zirconium dioxides
+28258000,282580,antimony,treated,W3_antimony,2024-08-15,all,Antimony oxides
+28369100,283691,lithium,control,,,all,Lithium carbonate
+28418010,284180,tungsten,treated,W4_feb2025,2025-02-04,all,Ammonium paratungstate
+28418020,284180,tungsten,treated,W4_feb2025,2025-02-04,all,Sodium tungstate
+28418030,284180,tungsten,treated,W4_feb2025,2025-02-04,all,Calcium wolframate
+28418040,284180,tungsten,treated,W4_feb2025,2025-02-04,all,Ammonium metatungstate
+28418090,284180,tungsten,treated,W4_feb2025,2025-02-04,all,"Other tungstates, nes"
+28461010,284610,cerium,control,,,all,Cerium oxide
+28461020,284610,cerium,control,,,all,Cerium hydroxide
+28461030,284610,cerium,control,,,all,Cerium carbonate
+28461090,284610,cerium,control,,,all,"Cerium compounds, nes"
+28469011,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Yttrium oxide
+28469012,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Lanthanum oxide
+28469013,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Neodymium oxide
+28469014,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Eurapium oxide
+28469015,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Dysprosium oxide
+28469016,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Terbium oxide
+28469017,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Praseodymium oxide (sesquioxide)
+28469018,284690,rare_earths,treated,W5_apr2025,2025-04-04,2022-2026,Lutecia oxide
+28469019,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,"Rare-earth oxides other than of cerium, nes"
+28469021,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Terbium chloride
+28469022,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Dysprosium chloride
+28469023,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Lanthanum chloride
+28469024,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Neodymium chloride
+28469025,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Praseodymium chloride
+28469026,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Yttrium chloride
+28469028,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Mixture of rare-earth chlorides
+28469029,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,"Rare-earth chlorides, nes"
+28469031,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Terbium fluoride
+28469032,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Dysprosium fluoride
+28469033,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Lanthanum fluoride
+28469034,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Neodymium fluoride
+28469035,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Praseodymium fluoride
+28469036,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Yttrium fluoride
+28469039,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,"Rare-earth fluorides, nes"
+28469041,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Lanthanum carbonate
+28469042,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Terbium carbonate
+28469043,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Dysprosium carbonate
+28469044,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Neodymium carbonate
+28469045,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Praseodymium carbonate
+28469046,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Yttrium carbonate
+28469048,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Mixture of rare-earth carbonate
+28469049,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,"Rare-earth carbonate, nes"
+28469091,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Other compounds of lanthanum
+28469092,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Other compounds of neodymium
+28469093,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Other compounds of terbium
+28469094,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Other compounds of dysprosium
+28469095,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Other compounds of praseodymium
+28469096,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Other compounds of yttrium
+28469099,284690,rare_earths,treated,W5_apr2025,2025-04-04,all,Compounds of rare-earth metals or mixture thereof
+28499010,284990,tungsten,treated,W4_feb2025,2025-02-04,all,Carbides of boron
+28499020,284990,tungsten,treated,W4_feb2025,2025-02-04,all,Carbides of tungsten
+28499090,284990,tungsten,treated,W4_feb2025,2025-02-04,all,"Other carbides, nes"
+38011000,380110,graphite,treated,W2_graphite,2023-10-20,all,Artificial graphite
+38019010,380190,graphite,treated,W2_graphite,2023-10-20,all,Spheroidized graphite by surface treatment
+38019090,380190,graphite,treated,W2_graphite,2023-10-20,all,Preparations of graphite or carbon in form of semimanufactures nes
+72021100,720211,ferroalloys,control,,,all,"Ferro-Mg, containing by weight more than 2% of carbon"
+72022100,720221,ferroalloys,control,,,all,"Ferro-silicon, containing by weight more than 55% of silicon"
+72023000,720230,ferroalloys,control,,,all,Ferro-silico-Mg
+72028010,720280,tungsten,ambiguous,,,all,Ferro-tungsten
+72028020,720280,tungsten,ambiguous,,,all,Ferro-silico-tungsten
+79011110,790111,zinc,control,,,all,"Zn,not alloyed,unwrought,cont. by weight>=99.995%"
+79011190,790111,zinc,control,,,all,"Zn,not alloyed,unwrought,cont. by weight 99.99%<=Zn<99.995%"
+80011000,800110,tin,control,,,all,Tin not alloyed unwrought
+81011000,810110,tungsten,ambiguous,,,all,Tungsten powders
+81019400,810194,tungsten,treated,W4_feb2025,2025-02-04,all,"Unwrought tungsten, including bars & rods obtained simply by sintering"
+81019910,810199,tungsten,treated,W4_feb2025,2025-02-04,all,"Bars & rods,exclude those obtained simply by sintering;profiles,plates"
+81019990,810199,tungsten,treated,W4_feb2025,2025-02-04,all,"Tungsten articles, nes"
+81021000,810210,molybdenum,treated,W4_feb2025,2025-02-04,all,Molybdenum powders
+81041100,810411,magnesium,control,,,all,Magnesium unwrought containg >= 99.8% of magnesium
+81041900,810419,magnesium,control,,,all,Magnesium unwrought nes
+81052010,810520,cobalt,control,,,all,"Intermediate products, smelted by Cobalt hydrometallurgy"
+81052020,810520,cobalt,control,,,all,Unwrought cobalt
+81052090,810520,cobalt,control,,,all,"Other cobalt,intermediate products,scrap & powders"
+81060010,810600,bismuth,treated,W4_feb2025,2025-02-04,2019-2021,Bismuth unwrought; waste & scrap; powders
+81060090,810600,bismuth,treated,W4_feb2025,2025-02-04,2019-2021,Bismuth wrought & articles thereof
+81061010,810610,bismuth,treated,W4_feb2025,2025-02-04,2022-2026,"Unwrought bismuth, waste and scrap, powder with a bismuth content of m[truncated on site]"
+81061090,810610,bismuth,treated,W4_feb2025,2025-02-04,2022-2026,Wrought bismuth and bismuth products with a bismuth content of more th[truncated on site]
+81069010,810690,bismuth,treated,W4_feb2025,2025-02-04,2022-2026,"Unwrought bismuth, waste and scrap, powder with a bismuth content of 9[truncated on site]"
+81069090,810690,bismuth,treated,W4_feb2025,2025-02-04,2022-2026,Wrought bismuth and bismuth products with a bismuth content of 99% or [truncated on site]
+81082021,810820,titanium,control,,,all,Titanium sponge
+81082029,810820,titanium,control,,,all,"Other titanium,unwrought"
+81082030,810820,titanium,control,,,all,Titanium powder
+81101010,811010,antimony,treated,W3_antimony,2024-08-15,all,Antimony unwrought
+81101020,811010,antimony,treated,W3_antimony,2024-08-15,all,Antimony powders
+81102000,811020,antimony,treated,W3_antimony,2024-08-15,all,Antimony waste & scrap
+81109000,811090,antimony,treated,W3_antimony,2024-08-15,all,Antimony wrought & articles thereof
+81110010,811100,manganese,control,,,all,Mn unwrought; waste & scrap; powders
+81110090,811100,manganese,control,,,all,Mg unwrought & articles thereof
+81122100,811221,chromium,control,,,all,"Chromium, unwrought; powders"
+81129210,811292,gallium_germanium,treated,W1_GaGe,2023-07-03,all,Unwrought germanium;waste & scrap; powders
+81129220,811292,gallium_germanium,treated,W1_GaGe,2023-07-03,all,Unwrought vanadium;waste & scrap; powders
+81129230,811292,gallium_germanium,treated,W1_GaGe,2023-07-03,all,Unwrought indium;waste & scrap; powders
+81129240,811292,gallium_germanium,treated,W1_GaGe,2023-07-03,all,Unwrought niobium;waste & scrap; powders
+81129290,811292,gallium_germanium,treated,W1_GaGe,2023-07-03,all,Other unwrought metal of heading 81.12;waste & scrap; powders
+81129910,811299,gallium_germanium,treated,W1_GaGe,2023-07-03,all,Unwrought germanium;waste & scrap; powders
+81129920,811299,gallium_germanium,treated,W1_GaGe,2023-07-03,all,Unwrought vanadium;waste & scrap; powders
+81129930,811299,gallium_germanium,treated,W1_GaGe,2023-07-03,all,Unwrought indium;waste & scrap; powders
+81129940,811299,gallium_germanium,treated,W1_GaGe,2023-07-03,all,Unwrought niobium(Colombium);waste & scrap; powders
+81129990,811299,gallium_germanium,treated,W1_GaGe,2023-07-03,all,Other unwrought metal of heading 81.12;waste & scrap; powders
+85051110,850511,rare_earths,treated,W5_apr2025,2025-04-04,all,"Permanent magnets/articles going to be prmnnt magnets, of rare-earth m[truncated on site]"
+85051190,850511,rare_earths,treated,W5_apr2025,2025-04-04,all,"Permanent magnets/articles going to be prmnnt magnets, of oth metal"

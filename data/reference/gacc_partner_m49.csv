@@ -1,0 +1,224 @@
+pcode,partner,m49,check
+101,Afghanistan,4.0,Afghanistan
+103,Bangladesh,50.0,Bangladesh
+106,Myanmar,104.0,Myanmar
+110,Hong Kong，China,344.0,Hong Kong
+111,India,699.0,?
+112,Indonesia,360.0,Indonesia
+113,Iran,364.0,"Iran, Islamic Republic of"
+116,Japan,392.0,Japan
+118,Kuwait,414.0,Kuwait
+119,Lao,418.0,Lao People's Democratic Republic
+122,Malaysia,458.0,Malaysia
+127,Pakistan,586.0,Pakistan
+133,Republic of Korea,410.0,"Korea, Republic of"
+136,Thailand,764.0,Thailand
+137,Türkiye,792.0,Türkiye
+141,Viet Nam,704.0,Viet Nam
+143,Taiwan，China,490.0,?
+201,Algeria,12.0,Algeria
+215,Egypt,818.0,Egypt
+236,Nigeria,566.0,Nigeria
+244,South Africa,710.0,South Africa
+254,Zimbabwe,716.0,Zimbabwe
+301,Belgium,56.0,Belgium
+304,Germany,276.0,Germany
+307,Italy,380.0,Italy
+309,Netherlands,528.0,Netherlands
+312,Spain,724.0,Spain
+344,Russia,643.0,Russian Federation
+350,Slovenia,705.0,Slovenia
+410,Brazil,76.0,Brazil
+502,United States,842.0,?
+132,Singapore,702.0,Singapore
+134,Sri Lanka,144.0,Sri Lanka
+138,United Arab Emirates,784.0,United Arab Emirates
+303,United Kingdom,826.0,United Kingdom
+315,Austria,40.0,Austria
+330,Sweden,752.0,Sweden
+402,Argentina,32.0,Argentina
+501,Canada,124.0,Canada
+232,Morocco,504.0,Morocco
+235,Niger,562.0,Niger
+416,Cuba,192.0,Cuba
+429,Mexico,484.0,Mexico
+601,Australia,36.0,Australia
+107,Cambodia,116.0,Cambodia
+120,Lebanon,422.0,Lebanon
+327,Poland,616.0,Poland
+339,Azerbai jan,31.0,Azerbaijan
+347,Ukraine,804.0,Ukraine
+351,Croatia,191.0,Croatia
+412,Chile,152.0,Chile
+419,Ecuador,218.0,Ecuador
+434,Peru,604.0,Peru
+114,Iraq,368.0,Iraq
+135,Syria,760.0,Syrian Arab Republic
+253,Zambia,894.0,Zambia
+126,Oman,512.0,Oman
+240,Senegal,686.0,Senegal
+318,Finland,246.0,Finland
+336,Lithuania,440.0,Lithuania
+444,Uruguay,858.0,Uruguay
+202,Angola,24.0,Angola
+214,Djibouti,262.0,Djibouti
+131,Saudi Arabia,682.0,Saudi Arabia
+247,Tanzania,834.0,"Tanzania, United Republic of"
+129,Philippines,608.0,Philippines
+149,Uzbekistan,860.0,Uzbekistan
+305,France,251.0,?
+145,Kazakhstan,398.0,Kazakhstan
+609,New Zealand,554.0,New Zealand
+224,Kenya,404.0,Kenya
+311,Portugal,620.0,Portugal
+358,Serbia,688.0,Serbia
+217,Ethiopia,231.0,Ethiopia
+117,Jordan,400.0,Jordan
+331,Switzerland,757.0,?
+310,Greece,300.0,Greece
+302,Denmark,208.0,Denmark
+445,Venezuela,862.0,"Venezuela, Bolivarian Republic of"
+426,Honduras,340.0,Honduras
+405,Barbados,52.0,Barbados
+335,Latvia,428.0,Latvia
+353,Slovakia,703.0,Slovakia
+413,Colombia,170.0,Colombia
+233,Mozambique,508.0,Mozambique
+124,Mongolia,496.0,Mongolia
+328,Romania,642.0,Romania
+146,Kyrgyzstan,417.0,Kyrgyzstan
+352,Czechia（Czech Republic）,203.0,Czechia
+316,Bulgaria,100.0,Bulgaria
+150,Georgia,268.0,Georgia
+152,Azerbai jan,31.0,Azerbaijan
+408,Bolivia,68.0,"Bolivia, Plurinational State of"
+130,Qatar,634.0,Qatar
+340,Belarus,112.0,Belarus
+306,Ireland,372.0,Ireland
+218,Gabon,266.0,Gabon
+250,Uganda,800.0,Uganda
+355,Bosnia and Herzegovina,70.0,Bosnia and Herzegovina
+252,Democratic Republic of Congo,180.0,"Congo, The Democratic Republic of the"
+249,Tunisia,788.0,Tunisia
+321,Hungary,348.0,Hungary
+248,Togo,768.0,Togo
+147,Tajikistan,762.0,Tajikistan
+121,"Macao,China",446.0,Macao
+308,Luxembourg,442.0,Luxembourg
+337,Georgia,268.0,Georgia
+229,Mali,466.0,Mali
+115,Israel,376.0,Israel
+125,Nepal,524.0,Nepal
+220,Ghana,288.0,Ghana
+234,Namibia,516.0,Namibia
+221,Guinea,324.0,Guinea
+611,Papua New Guinea,598.0,Papua New Guinea
+213,Congo,178.0,Congo
+206,Cameroon,120.0,Cameroon
+326,Norway,579.0,?
+427,Jamaica,388.0,Jamaica
+418,Dominican Republic,214.0,Dominican Republic
+148,Turkmenistan,795.0,Turkmenistan
+226,Libya,434.0,Libya
+109,Democratic People's Republic of Korea,408.0,"Korea, Democratic People's Republic of"
+246,Sudan,729.0,Sudan
+243,Somalia,706.0,Somalia
+323,Liechtenstein,438.0,Liechtenstein
+151,Armenia,51.0,Armenia
+334,Estonia,233.0,Estonia
+433,Paraguay,600.0,Paraguay
+104,Bhutan,64.0,Bhutan
+102,Bahrain,48.0,Bahrain
+415,Costa Rica,188.0,Costa Rica
+432,Panama,591.0,Panama
+108,Cyprus,196.0,Cyprus
+411,Cayman Islands,136.0,Cayman Islands
+621,Marshall Islands,584.0,Marshall Islands
+225,Liberia,430.0,Liberia
+338,Armenia,51.0,Armenia
+440,El Salvador,222.0,El Salvador
+431,Nicaragua,558.0,Nicaragua
+424,Guyana,328.0,Guyana
+105,Brunei,96.0,Brunei Darussalam
+322,Iceland,352.0,Iceland
+241,Seychelles,690.0,Seychelles
+343,Moldova,498.0,"Moldova, Republic of"
+442,Trinidad and Tobago,780.0,Trinidad and Tobago
+313,Albania,8.0,Albania
+203,Benin,204.0,Benin
+441,Suriname,740.0,Suriname
+354,North Macedonia,807.0,North Macedonia
+603,Fiji,242.0,Fiji
+435,Puerto Rico,630.0,Puerto Rico
+204,Botswana,72.0,Botswana
+231,Mauritius,480.0,Mauritius
+607,New Caledonia,540.0,New Caledonia
+223,Cote d'lvoire,384.0,Côte d'Ivoire
+123,Maldives,462.0,Maldives
+423,Guatemala,320.0,Guatemala
+251,Burkina Faso,854.0,Burkina Faso
+211,Chad,148.0,Chad
+230,Mauritania,478.0,Mauritania
+238,Rwanda,646.0,Rwanda
+205,Burundi,108.0,Burundi
+144,Timor-Leste,626.0,Timor-Leste
+260,South Sudan,728.0,South Sudan
+222,Guinea-Bissau,624.0,Guinea-Bissau
+324,Malta,470.0,Malta
+227,Madagascar,450.0,Madagascar
+404,Bahamas,44.0,Bahamas
+139,Yemen,887.0,Yemen
+359,Montenegro,499.0,Montenegro
+417,Curacao,531.0,Netherlands
+425,Haiti,332.0,Haiti
+314,Andorra,20.0,Andorra
+329,San Marino,674.0,San Marino
+629,Guam,316.0,Guam
+237,Réunion,638.0,Réunion
+451,Bouvet Island,74.0,Bouvet Island
+623,French Polynesia,258.0,French Polynesia
+422,Guadeloupe,312.0,Guadeloupe
+608,Vanuatu,548.0,Vanuatu
+357,Faroe Islands,234.0,Faroe Islands
+447,Saint Kitts and Nevis,659.0,Saint Kitts and Nevis
+699,Other Oceanian Territories,,
+128,Palestine,275.0,"Palestine, State of"
+255,Lesotho,426.0,Lesotho
+325,Monaco,492.0,Monaco
+437,Saint Lucia,662.0,Saint Lucia
+208,Cabo Verde,132.0,Cabo Verde
+216,Equatorial Guinea,226.0,Equatorial Guinea
+228,Malawi,454.0,Malawi
+219,Gambia,270.0,Gambia
+406,Belize,84.0,Belize
+403,Aruba,533.0,Aruba
+239,Sao Tome and Principe,678.0,Sao Tome and Principe
+401,Antigua & Barbuda,28.0,Antigua and Barbuda
+420,French Guiana,254.0,French Guiana
+613,Solomon Islands,90.0,Solomon Islands
+258,Eritrea,232.0,Eritrea
+449,"Bonaire, Sint Eustatius and Saba",535.0,"Bonaire, Sint Eustatius and Saba"
+421,Grenada,308.0,Grenada
+439,Saint Vincent and the Grenadines,670.0,Saint Vincent and the Grenadines
+242,Sierra Leone,694.0,Sierra Leone
+414,Dominica,212.0,Dominica
+212,Comoros,174.0,Comoros
+259,Mayotte,175.0,Mayotte
+614,Tonga,776.0,Tonga
+209,Central African Republic,140.0,Central African Republic
+606,Nauru,520.0,Nauru
+430,Montserrat,500.0,Montserrat
+438,Saint Martin (French Part),663.0,Saint Martin (French part)
+443,Turks and Caicos Islands,796.0,Turks and Caicos Islands
+602,Cook Islands,184.0,Cook Islands
+257,Swaziland,748.0,Eswatini
+245,Western Sahara,732.0,Western Sahara
+320,Gibraltar,292.0,Gibraltar
+619,Tuvalu,798.0,Tuvalu
+362,Isle of Man,833.0,Isle of Man
+428,Martinique,474.0,Martinique
+455,United States Virgin Islands,850.0,"Virgin Islands, U.S."
+626,American Samoa,16.0,American Samoa
+617,Samoa,882.0,Samoa
+503,Greenland,304.0,Greenland
+627,Cocos (Keeling) Islands,166.0,Cocos (Keeling) Islands

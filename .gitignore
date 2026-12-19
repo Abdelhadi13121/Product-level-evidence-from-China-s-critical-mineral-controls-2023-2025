@@ -1,0 +1,9 @@
+results/
+logs/
+__pycache__/
+*.pyc
+data/raw/comtrade/cache_*/
+data/raw/comtrade/download_log.txt
+data/raw/comtrade/download_problems.csv
+data/raw/comtrade/mirror_download_log.txt
+.DS_Store

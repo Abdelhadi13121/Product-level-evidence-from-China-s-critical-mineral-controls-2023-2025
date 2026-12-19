@@ -1,0 +1,99 @@
+hs8,hs6,gacc_description,element,wave,announcement,announced,effective_month,legal_status,basis,years_in_tariff
+25041010,250410,Natural graphite in flakes,graphite,W2,2023-39,2023-10-20,2023-12,full,2504101000,all
+25041091,250410,Spherical graphite,graphite,W2,2023-39,2023-10-20,2023-12,full,2504109100,all
+25041099,250410,"Other natural graphite, in powder of in flakes",graphite,W2,2023-39,2023-10-20,2023-12,none,not listed,all
+26171010,261710,Crude antimony (Antimony concentrates of mineral products),Sb,W3,2024-33,2024-08-15,2024-09,full,2617101000,all
+26171090,261710,"Other antimony ores&concentrates, nes",Sb,W3,2024-33,2024-08-15,2024-09,full,"2617109001, 2617109090",all
+28045000,280450,Boron; tellurium,Te,W4,2025-10,2025-02-04,2025-02,partial,2804500001 (Te; line shared with B),all
+28053011,280530,"Neodymium, not intermixed or interalloyed",Nd,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28053012,280530,"Dysprosium, not intermixed or interalloyed",Dy,W5,2025-18,2025-04-04,2025-04,full,2805301200,all
+28053013,280530,"Terbium,not intermixed or interalloyed",Tb,W5,2025-18,2025-04-04,2025-04,full,2805301300,all
+28053014,280530,"Lanthanum, not intermixed or interalloyed",La,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28053015,280530,"Cerium, not intermixed or interalloyed",Ce,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28053016,280530,"Praseodymium, not intermixed or interalloyed",Pr,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28053017,280530,"Yttrium, not intermixed or interalloyed",Y,W5,2025-18,2025-04-04,2025-04,full,2805301700,all
+28053018,280530,"Scandium, not intermixed or interalloyed",Sc,W5,2025-18,2025-04-04,2025-04,full,2805301800,2022-2026
+28053019,280530,"Othr rare-earth metals, scandium, not intermixed or interalloyed",Sm/Gd/Lu+other,W5,2025-18,2025-04-04,2025-04,partial,"2805301910 (Sm, Gd, Lu metal)",all
+28053021,280530,"Rare-earth metals, scandium&yttrium, battery grade, inter- mixed/alloy",mixed,W5,2025-18,2025-04-04,2025-04,partial,alloys of listed elements,all
+28053029,280530,"Rare-earth metals, scandium&yttrium, inter- mixed/alloyed, nes",mixed,W5,2025-18,2025-04-04,2025-04,partial,alloys of listed elements,all
+28256000,282560,Germanium oxides&zirconium dioxides,Ge,W1,2023-23,2023-07-03,2023-08,partial,2825600002 (GeO2; line shared with ZrO2),all
+28258000,282580,Antimony oxides,Sb,W3,2024-33,2024-08-15,2024-09,partial,2825800010,all
+28418010,284180,Ammonium paratungstate,W,W4,2025-10,2025-02-04,2025-02,full,2841801000,all
+28418020,284180,Sodium tungstate,W,W4,2025-10,2025-02-04,2025-02,none,not listed,all
+28418030,284180,Calcium wolframate,W,W4,2025-10,2025-02-04,2025-02,none,not listed,all
+28418040,284180,Ammonium metatungstate,W,W4,2025-10,2025-02-04,2025-02,none,not listed,all
+28418090,284180,"Other tungstates, nes",W,W4,2025-10,2025-02-04,2025-02,none,not listed,all
+28469011,284690,Yttrium oxide,Y,W5,2025-18,2025-04-04,2025-04,full,2846901100,all
+28469012,284690,Lanthanum oxide,La,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469013,284690,Neodymium oxide,Nd,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469014,284690,Eurapium oxide,Eu,W5,2025-18,2025-04-04,2025-04,none,"not listed (Eu: 2025-57, suspended before entry into force)",all
+28469015,284690,Dysprosium oxide,Dy,W5,2025-18,2025-04-04,2025-04,full,2846901500,all
+28469016,284690,Terbium oxide,Tb,W5,2025-18,2025-04-04,2025-04,full,2846901600,all
+28469017,284690,Praseodymium oxide (sesquioxide),Pr,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469018,284690,Lutecia oxide,Lu,W5,2025-18,2025-04-04,2025-04,full,2846901800,2022-2026
+28469019,284690,"Rare-earth oxides other than of cerium, nes",mixed,W5,2025-18,2025-04-04,2025-04,partial,10-digit subheadings for Sm/Gd/Lu/Sc compounds and mixtures,all
+28469021,284690,Terbium chloride,Tb,W5,2025-18,2025-04-04,2025-04,full,2846902100,all
+28469022,284690,Dysprosium chloride,Dy,W5,2025-18,2025-04-04,2025-04,full,2846902200,all
+28469023,284690,Lanthanum chloride,La,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469024,284690,Neodymium chloride,Nd,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469025,284690,Praseodymium chloride,Pr,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469026,284690,Yttrium chloride,Y,W5,2025-18,2025-04-04,2025-04,full,2846902600,all
+28469028,284690,Mixture of rare-earth chlorides,mixed,W5,2025-18,2025-04-04,2025-04,partial,10-digit subheadings for Sm/Gd/Lu/Sc compounds and mixtures,all
+28469029,284690,"Rare-earth chlorides, nes",mixed,W5,2025-18,2025-04-04,2025-04,partial,10-digit subheadings for Sm/Gd/Lu/Sc compounds and mixtures,all
+28469031,284690,Terbium fluoride,Tb,W5,2025-18,2025-04-04,2025-04,full,2846903100,all
+28469032,284690,Dysprosium fluoride,Dy,W5,2025-18,2025-04-04,2025-04,full,2846903200,all
+28469033,284690,Lanthanum fluoride,La,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469034,284690,Neodymium fluoride,Nd,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469035,284690,Praseodymium fluoride,Pr,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469036,284690,Yttrium fluoride,Y,W5,2025-18,2025-04-04,2025-04,full,2846903600,all
+28469039,284690,"Rare-earth fluorides, nes",mixed,W5,2025-18,2025-04-04,2025-04,partial,10-digit subheadings for Sm/Gd/Lu/Sc compounds and mixtures,all
+28469041,284690,Lanthanum carbonate,La,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469042,284690,Terbium carbonate,Tb,W5,2025-18,2025-04-04,2025-04,full,2846904200,all
+28469043,284690,Dysprosium carbonate,Dy,W5,2025-18,2025-04-04,2025-04,full,2846904300,all
+28469044,284690,Neodymium carbonate,Nd,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469045,284690,Praseodymium carbonate,Pr,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469046,284690,Yttrium carbonate,Y,W5,2025-18,2025-04-04,2025-04,full,2846904600,all
+28469048,284690,Mixture of rare-earth carbonate,mixed,W5,2025-18,2025-04-04,2025-04,partial,10-digit subheadings for Sm/Gd/Lu/Sc compounds and mixtures,all
+28469049,284690,"Rare-earth carbonate, nes",mixed,W5,2025-18,2025-04-04,2025-04,partial,10-digit subheadings for Sm/Gd/Lu/Sc compounds and mixtures,all
+28469091,284690,Other compounds of lanthanum,La,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469092,284690,Other compounds of neodymium,Nd,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469093,284690,Other compounds of terbium,Tb,W5,2025-18,2025-04-04,2025-04,full,2846909300,all
+28469094,284690,Other compounds of dysprosium,Dy,W5,2025-18,2025-04-04,2025-04,full,2846909400,all
+28469095,284690,Other compounds of praseodymium,Pr,W5,2025-18,2025-04-04,2025-04,none,not listed,all
+28469096,284690,Other compounds of yttrium,Y,W5,2025-18,2025-04-04,2025-04,partial,2846909690 only (2846909601 LED phosphors not listed),all
+28469099,284690,Compounds of rare-earth metals or mixture thereof,mixed,W5,2025-18,2025-04-04,2025-04,partial,10-digit subheadings for Sm/Gd/Lu/Sc compounds and mixtures,all
+28499010,284990,Carbides of boron,B,W4,2025-10,2025-02-04,2025-02,none,not listed,all
+28499020,284990,Carbides of tungsten,W,W4,2025-10,2025-02-04,2025-02,full,2849902000,all
+28499090,284990,"Other carbides, nes",other,W4,2025-10,2025-02-04,2025-02,none,not listed,all
+38011000,380110,Artificial graphite,graphite,W2,2023-39,2023-10-20,2023-12,partial,3801100030 (high-purity/strength/density only),all
+38019010,380190,Spheroidized graphite by surface treatment,graphite,W2,2023-39,2023-10-20,2023-12,full,3801901000,all
+38019090,380190,Preparations of graphite or carbon in form of semimanufactures nes,graphite,W2,2023-39,2023-10-20,2023-12,partial,3801909010,all
+72028010,720280,Ferro-tungsten,W,W4,2025-10,2025-02-04,2025-02,none,not listed,all
+72028020,720280,Ferro-silico-tungsten,W,W4,2025-10,2025-02-04,2025-02,none,not listed,all
+81011000,810110,Tungsten powders,W,W4,2025-10,2025-02-04,2025-02,none,not listed,all
+81019400,810194,"Unwrought tungsten, including bars & rods obtained simply by sintering",W,W4,2025-10,2025-02-04,2025-02,partial,"8101940001 (solid W >=97%, W-Cu, W-Ni-Fe/Cu alloys)",all
+81019910,810199,"Bars & rods,exclude those obtained simply by sintering;profiles,plates",W,W4,2025-10,2025-02-04,2025-02,partial,8101991001,all
+81019990,810199,"Tungsten articles, nes",W,W4,2025-10,2025-02-04,2025-02,partial,8101999001,all
+81021000,810210,Molybdenum powders,Mo,W4,2025-10,2025-02-04,2025-02,partial,"8102100001 (>=97% Mo, <=50um)",all
+81060010,810600,Bismuth unwrought; waste & scrap; powders,Bi,W4,2025-10,2025-02-04,2025-02,pre2022,pre-2022 code,2019-2021
+81060090,810600,Bismuth wrought & articles thereof,Bi,W4,2025-10,2025-02-04,2025-02,pre2022,pre-2022 code,2019-2021
+81061010,810610,"Unwrought bismuth, waste and scrap, powder with a bismuth content of m[truncated on site]",Bi,W4,2025-10,2025-02-04,2025-02,partial,"8106101091, 8106101092, 8106101099",2022-2026
+81061090,810610,Wrought bismuth and bismuth products with a bismuth content of more th[truncated on site],Bi,W4,2025-10,2025-02-04,2025-02,partial,8106109090,2022-2026
+81069010,810690,"Unwrought bismuth, waste and scrap, powder with a bismuth content of 9[truncated on site]",Bi,W4,2025-10,2025-02-04,2025-02,partial,"8106901019, 8106901029, 8106901099",2022-2026
+81069090,810690,Wrought bismuth and bismuth products with a bismuth content of 99% or [truncated on site],Bi,W4,2025-10,2025-02-04,2025-02,partial,8106909090,2022-2026
+81101010,811010,Antimony unwrought,Sb,W3,2024-33,2024-08-15,2024-09,full,8110101000,all
+81101020,811010,Antimony powders,Sb,W3,2024-33,2024-08-15,2024-09,full,8110102000,all
+81102000,811020,Antimony waste & scrap,Sb,W3,2024-33,2024-08-15,2024-09,full,8110200000,all
+81109000,811090,Antimony wrought & articles thereof,Sb,W3,2024-33,2024-08-15,2024-09,full,8110900000,all
+81129210,811292,Unwrought germanium;waste & scrap; powders,Ge,W1,2023-23,2023-07-03,2023-08,full,"8112921010, 8112921090",all
+81129220,811292,Unwrought vanadium;waste & scrap; powders,V,W1,2023-23,2023-07-03,2023-08,none,not listed,all
+81129230,811292,Unwrought indium;waste & scrap; powders,In,W1,2023-23,2023-07-03,2023-08,none,not listed (2025-10 lists only In phosphide/organics),all
+81129240,811292,Unwrought niobium;waste & scrap; powders,Nb,W1,2023-23,2023-07-03,2023-08,none,not listed,all
+81129290,811292,Other unwrought metal of heading 81.12;waste & scrap; powders,Ga,W1,2023-23,2023-07-03,2023-08,full,"8112929010 (quoted as 8110929010), 8112929090",all
+81129910,811299,Unwrought germanium;waste & scrap; powders,Ge,W1,2023-23,2023-07-03,2023-08,full,8112991000,all
+81129920,811299,Unwrought vanadium;waste & scrap; powders,V,W1,2023-23,2023-07-03,2023-08,none,not listed,all
+81129930,811299,Unwrought indium;waste & scrap; powders,In,W1,2023-23,2023-07-03,2023-08,none,not listed,all
+81129940,811299,Unwrought niobium(Colombium);waste & scrap; powders,Nb,W1,2023-23,2023-07-03,2023-08,none,not listed,all
+81129990,811299,Other unwrought metal of heading 81.12;waste & scrap; powders,Ga,W1,2023-23,2023-07-03,2023-08,full,8112999000,all
+85051110,850511,"Permanent magnets/articles going to be prmnnt magnets, of rare-earth m[truncated on site]",magnets,W5,2025-18,2025-04-04,2025-04,partial,Dy/Tb-containing NdFeB and SmCo only (2025-18; 2025-61 suspended),all
+85051190,850511,"Permanent magnets/articles going to be prmnnt magnets, of oth metal",magnets,W5,2025-18,2025-04-04,2025-04,none,not listed,all
